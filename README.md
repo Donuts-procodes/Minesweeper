@@ -22,9 +22,9 @@ source .venv/bin/activate
 pip install pygame
 ```
 
--- Save the game file in this folder as:
--- minesweep.py
--- (Paste the full script you have into that file.)
+- **Save the game file in this folder as:**
+  - minesweep.py
+  - (Paste the full script you have into that file.)
 
 ## Run the game
 ```sh
