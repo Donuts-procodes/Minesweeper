@@ -1,4 +1,4 @@
-#MINESWEEPER GAME
+# MINESWEEPER GAME
 
 ## Create and activate a virtual environment (recommended)
 ```sh
