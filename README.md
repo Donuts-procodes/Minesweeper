@@ -33,5 +33,5 @@ python minesweep.py
 
 ## If macOS/Linux:
 ```sh 
-# python3 minesweep.py
+python3 minesweep.py
 ```
