@@ -1,23 +1,37 @@
-# Create and activate a virtual environment (recommended)
-python --version
+#MINESWEEPER GAME
 
-# Windows
+## Create and activate a virtual environment (recommended)
+```sh
+python --version
+```
+
+## Windows
+```sh 
 python -m venv .venv
 .venv\Scripts\activate
+```
 
-# macOS/Linux
-# python3 -m venv .venv
-# source .venv/bin/activate
+## macOS/Linux
+```sh 
+python3 -m venv .venv
+source .venv/bin/activate
+```
 
-# Install dependency
+## Install dependency
+```sh
 pip install pygame
+```
 
-# Save the game file in this folder as:
-# minesweeper_px_responsive.py
-# (Paste the full script you have into that file.)
+-- Save the game file in this folder as:
+-- minesweep.py
+-- (Paste the full script you have into that file.)
 
-# Run the game
-python minesweeper_px_responsive.py
+## Run the game
+```sh
+python minesweep.py
+```
 
-# If macOS/Linux:
-# python3 minesweeper_px_responsive.py
+## If macOS/Linux:
+```sh 
+# python3 minesweep.py
+```
